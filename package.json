@@ -1,0 +1,10 @@
+{
+  "name": "magpie-route-pulse",
+  "version": "0.1.0",
+  "description": "Local per-provider/model latency and rate-limit summaries for Magpie",
+  "type": "module",
+  "license": "MIT",
+  "private": true,
+  "magpie": {"gateway": "./route-pulse.gateway.js", "options": {"windowMinutes": 60, "emitSeconds": 120, "minSamples": 5}},
+  "scripts": {"test": "node --test"}
+}
